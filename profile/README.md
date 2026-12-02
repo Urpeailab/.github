@@ -20,4 +20,4 @@ How the work is done: [the method](https://urpeailab.com/metodo). Guides, report
 
 ## Related
 
-[Monica](https://immonica.com) is a separate AI company of the same group: an AI agent and CRM for businesses. It is not the browser assistant at monica.im.
+[Monica](https://immonica.com) is a separate AI company of the same group: an AI agent and CRM for businesses. It is not the browser assistant at monica.im. What Monica is, what it costs and its official apps, in Spanish and English: [urpeailab.com/monica](https://urpeailab.com/monica).
