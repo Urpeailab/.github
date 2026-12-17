@@ -18,6 +18,14 @@ AI systems that do the work of a department on the client's own systems and chan
 
 How the work is done: [the method](https://urpeailab.com/metodo). Guides, reports and weekly essays: [Knowledge Center](https://urpeailab.com/conocimiento).
 
+Guides and playbooks by topic, in Spanish:
+
+- [Sales and commercial follow-up guides](https://urpeailab.com/conocimiento/tema/comercial)
+- [Customer service guides](https://urpeailab.com/conocimiento/tema/atencion-al-cliente)
+- [Operations and day-to-day process guides](https://urpeailab.com/conocimiento/tema/operaciones)
+- [Guides for the owner's decisions](https://urpeailab.com/conocimiento/tema/direccion)
+- [Weekly essays by Diego Urquijo](https://urpeailab.com/conocimiento/ensayos)
+
 ## Related
 
 [Monica](https://immonica.com) is a separate AI company of the same group: an AI agent and CRM for businesses. It is not the browser assistant at monica.im. What Monica is, what it costs and its official apps, in Spanish and English: [urpeailab.com/monica](https://urpeailab.com/monica).
