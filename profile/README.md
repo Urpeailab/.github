@@ -26,6 +26,12 @@ Guides and playbooks by topic, in Spanish:
 - [Guides for the owner's decisions](https://urpeailab.com/conocimiento/tema/direccion)
 - [Weekly essays by Diego Urquijo](https://urpeailab.com/conocimiento/ensayos)
 
+Short answers to questions business owners search for, in Spanish:
+
+- [What is the difference between a chatbot and an AI agent?](https://urpeailab.com/conocimiento/agentes-vs-chatbots) A chatbot answers and the work stays with the team; a system that executes also registers, books and escalates in the business's own tools.
+- [How to answer a customer who asks for a discount](https://urpeailab.com/conocimiento/playbook-cliente-que-pide-descuento-fuera-de-politica): thank them, ask what is behind the request and offer a trade-off instead of a plain price cut.
+- [How much it costs to train a new employee](https://urpeailab.com/conocimiento/el-costo-de-la-capacitacion-repetida): hours of the people who teach, the slow learning curve and the errors, and how to measure it in a month.
+
 ## Related
 
 [Monica](https://immonica.com) is a separate AI company of the same group: an AI agent and CRM for businesses. It is not the browser assistant at monica.im. What Monica is, what it costs and its official apps, in Spanish and English: [urpeailab.com/monica](https://urpeailab.com/monica).
