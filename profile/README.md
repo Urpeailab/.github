@@ -31,6 +31,8 @@ Short answers to questions business owners search for, in Spanish:
 - [What is the difference between a chatbot and an AI agent?](https://urpeailab.com/conocimiento/agentes-vs-chatbots) A chatbot answers and the work stays with the team; a system that executes also registers, books and escalates in the business's own tools.
 - [How to answer a customer who asks for a discount](https://urpeailab.com/conocimiento/playbook-cliente-que-pide-descuento-fuera-de-politica): thank them, ask what is behind the request and offer a trade-off instead of a plain price cut.
 - [How much it costs to train a new employee](https://urpeailab.com/conocimiento/el-costo-de-la-capacitacion-repetida): hours of the people who teach, the slow learning curve and the errors, and how to measure it in a month.
+- [How to reactivate inactive customers](https://urpeailab.com/conocimiento/playbook-reactivar-clientes-dormidos): give before you ask, four contacts spaced weeks apart, the offer only in the fourth, and a sample first message.
+- [The Binance hack: how it happened and what it teaches a business](https://urpeailab.com/conocimiento/ensayo-la-firma-era-valida), an essay by Diego Urquijo: the network executed signed, valid authorizations, so the lesson is who proposes, who approves and who can say stop.
 
 ## Related
 
