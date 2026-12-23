@@ -35,6 +35,8 @@ Short answers to questions business owners search for, in Spanish:
 - [The Binance hack: how it happened and what it teaches a business](https://urpeailab.com/conocimiento/ensayo-la-firma-era-valida), an essay by Diego Urquijo: the network executed signed, valid authorizations, so the lesson is who proposes, who approves and who can say stop.
 - [What a weekly operations meeting is and how to run it in 15 minutes](https://urpeailab.com/conocimiento/playbook-reunion-semanal-de-operacion): the numbers against last week, up to three escalated cases, one decision per case, each with an owner and a date in a change log.
 - [Jalapeño, the OpenAI chip its own AI helped design](https://urpeailab.com/conocimiento/ensayo-herramienta-que-se-construye), an essay by Diego Urquijo: what a tool that helps build its successor teaches a company about writing its own work cycles before automating them.
+- [How AI is used in logistics, insurance, healthcare and nine other industries](https://urpeailab.com/industrias): six concrete uses per industry, from freight quotes and proof-of-delivery collection to policy renewals and patient reminders, with the human decision kept where it belongs.
+- [How AI helps business decision-making](https://urpeailab.com/departamentos/direccion): one dashboard with sales, bank, operations and marketing numbers kept current, alerts by WhatsApp or email when an indicator goes out of range, and forecasts from the company's own data.
 
 ## Related
 
