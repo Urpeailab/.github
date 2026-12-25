@@ -37,6 +37,8 @@ Short answers to questions business owners search for, in Spanish:
 - [Jalapeño, the OpenAI chip its own AI helped design](https://urpeailab.com/conocimiento/ensayo-herramienta-que-se-construye), an essay by Diego Urquijo: what a tool that helps build its successor teaches a company about writing its own work cycles before automating them.
 - [How AI is used in logistics, insurance, healthcare and nine other industries](https://urpeailab.com/industrias): six concrete uses per industry, from freight quotes and proof-of-delivery collection to policy renewals and patient reminders, with the human decision kept where it belongs.
 - [How AI helps business decision-making](https://urpeailab.com/departamentos/direccion): one dashboard with sales, bank, operations and marketing numbers kept current, alerts by WhatsApp or email when an indicator goes out of range, and forecasts from the company's own data.
+- [How to write a customer service script](https://urpeailab.com/conocimiento/guia-guion-atencion-humano): for each frequent question, write the real need behind it and an answer that solves that need; acknowledge what the customer said, keep the language of the industry, remember what they already told you, allow more than one way to say it and mark when a person takes over. Then read it aloud and test it against real conversations.
+- [Who handles contract renewal conversations before the expiration date](https://urpeailab.com/conocimiento/playbook-renovaciones-de-contrato): a person with authority over the client relationship leads the conversation and approves exceptions, while a system keeps each client's file current, watches risk signals and sends the first value message three to four months before the contract ends.
 
 ## Related
 
